@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "name": "demo_static",
+      "base_url": "https://example.com",
+      "matches_path": "/",
+      "type": "static",
+      "enabled": true
+    }
+  ]
+}
